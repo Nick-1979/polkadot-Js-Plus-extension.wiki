@@ -1,1 +1,1 @@
-Plus is standing on the shoulder of a Giant named Polkadot js extension!
+Plus is standing on the shoulder of a giant named Polkadot js extension!
