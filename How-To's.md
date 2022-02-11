@@ -1,8 +1,8 @@
-Accounts page, shows the list of all accounts and their balances which you have created/imported on Polkadot/Kusama blockchain and parachains.
+### Accounts page, shows the list of all accounts and their balances which you have created/imported on Polkadot/Kusama blockchain and parachains.
 
 ![accounts page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/accountsPage00.PNG)
 
-To Transfer funds, first add a recipient, you can even choose a recipient from you own accounts to transfer between your accounts:
+### To Transfer funds, first add a recipient, you can even choose a recipient from you own accounts to transfer between your accounts:
 
 ![add recipient page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/addRecepiet00.PNG)
 
