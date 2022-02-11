@@ -21,16 +21,19 @@ After a little while, depend on the network response time, transaction will be d
 <!-- ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionDone0100.PNG) -->
 ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionDone0200.PNG)
 
-Transactions' history can be seen from the account page, which shows transactions detail, status, failure reason  if transaction failed, and a link to Subscan for more info.
+### Transactions' history
+Those can be seen from the account page, which shows transactions detail, status, failure reason  if transaction failed, and a link to Subscan for more info.
 
 ![transaction history page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionHistory00.PNG)
 
 ![transaction detail page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionHistory01.PNG)
 
-
+### QR code
 Entering the crypto address is error prone, so it is useful to use the QR code for scanning by a mobile wallet.
 
 ![Address QR code page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/addressQrCode00.PNG)
+
+### Easy staking
 
 Now, you can easily stake using the Polkadot JS Plus extension. you just need enter the amount you want to stake and choose auto mode, it will do the rest.
 
