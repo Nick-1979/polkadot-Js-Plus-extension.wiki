@@ -24,22 +24,26 @@ Steps to build the extension and view your changes in a browser:
 
 Once added, you can create an account (via a generated seed) or import via an existing seed.
 
-## To test on westend:
+## Testing
 
-1- add genesis of wetend to '@polkadot/networks/default.js':
+* Test on Westend blockchain is possible via the provided add-on. To receive some westies (Westend's native token) for a created account use [Westend Faucet](https://matrix.to/#/#westend_faucet:matrix.org)
 
-    westend:['0xe143f23803ac50e8f6f8e62695d1ce9e4e1d68aa36c1cd2cfd15340213f3423e'] 
+* To build the extension on your own, Westend genesis and info needs to be added to the corresponding files:
 
+    1. add genesis of wetend to '@polkadot/networks/default.js': 
+> > > > westend:['0xe143f23803ac50e8f6f8e62695d1ce9e4e1d68aa36c1cd2cfd15340213f3423e'] 
 
-2- add network info of westend to '@polkadot/networks/substrate.js':
+    2. add network info of westend to '@polkadot/networks/substrate.js':
 
- {
-    decimals: [12],
-    displayName: 'Westend', 
-    network: 'westend',
-    prefix: 42,
-    standardAccount: '*25519',
-    symbols: ['WND'],
-    website: 'https://polkadot.network'
-  }
+ > > > > {
+> > > >     decimals: [12],
+> > > >     displayName: 'Westend', 
+> > > >     network: 'westend',
+> > > >     prefix: 42,
+> > > >     standardAccount: '*25519',
+> > > >     symbols: ['WND'],
+> > > >     website: 'https://polkadot.network'
+> > > >   }
 
+* To run unit tests use: 
+`yarn test:plus`
