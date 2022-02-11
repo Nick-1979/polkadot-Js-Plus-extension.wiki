@@ -28,13 +28,14 @@ Those can be seen from the account page, which shows transactions detail, status
 
 ![transaction detail page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionHistory01.PNG)
 
+
 ### QR code
 Entering the crypto address is error prone, so it is useful to use the QR code for scanning by a mobile wallet.
 
 ![Address QR code page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/addressQrCode00.PNG)
 
-### Easy staking
 
+### Easy staking
 Now, you can easily stake using the Polkadot JS Plus extension. you just need enter the amount you want to stake and choose auto mode, it will do the rest.
 
 ![stake page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/stake00.PNG)
@@ -51,6 +52,7 @@ Finally confirm staking/unstaking/redeem similarly.
 
 ![confirm staking page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmStaking00.PNG)
 
+### Crowd loans
 Contribution in crowd loans now is possible via the extension, go to 'contribute in crowd loans' menu:
 
 ![contribute in crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
@@ -62,6 +64,8 @@ Choose the relay chain, view the active crowd loans, select one:
 Do contribute and confirm it.
 
 ![confirm contribution page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmContribute00.PNG)
+
+### Governance
 
 
 
