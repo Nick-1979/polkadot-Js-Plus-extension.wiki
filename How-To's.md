@@ -1,0 +1,62 @@
+Accounts page, shows the list of all accounts and their balances which you have created/imported on Polkadot/Kusama blockchain and parachains.
+
+![accounts page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/accountsPage00.PNG)
+
+To Transfer funds, first add a recipient, you can even choose a recipient from you own accounts to transfer between your accounts:
+
+![add recipient page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/addRecepiet00.PNG)
+
+While Choosing an amount to transfer, the extension shows appropriate alerts based on your input. Click on Safe Max to withdraw all from your account while still keeping your account active.
+
+![transfer funds page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transferFunds00.PNG)
+
+In transaction confirmation page, confirm the transaction to broadcast it on the blockchain by entering your sending account's password.
+
+![confirm transaction page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransaction00.PNG)
+
+After a little while, depend on the network response time, transaction will be done, you see the following page and your balance(s) are updated.
+
+<!-- ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionDone0100.PNG) -->
+![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionDone0200.PNG)
+
+Transactions' history can be seen from the account page, which shows transactions detail, status, failure reason  if transaction failed, and a link to Subscan for more info.
+
+![transaction history page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionHistory00.PNG)
+
+![transaction detail page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionHistory01.PNG)
+
+
+Entering the crypto address is error prone, so it is useful to use the QR code for scanning by a mobile wallet.
+
+![Address QR code page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/addressQrCode00.PNG)
+
+Now, you can easily stake using the Polkadot JS Plus extension. you just need enter the amount you want to stake and choose auto mode, it will do the rest.
+
+![stake page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/stake00.PNG)
+
+View your nominated validators info, even edit the list of the validators.
+
+![nominated validators page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/nominatedValidators00.PNG)
+
+Nominate validators automatically or select them yourself.
+
+![select validators page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/selectValidators00.PNG)
+
+Finally confirm staking/unstaking/redeem similarly.
+
+![confirm staking page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmStaking00.PNG)
+
+Contribution in crowd loans now is possible via the extension, go to 'contribute in crowd loans' menu:
+
+![contribute in crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
+ 
+Choose the relay chain, view the active crowd loans, select one:
+
+![view available crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/crowdloans00.PNG)
+ 
+Do contribute and confirm it.
+
+![confirm contribution page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmContribute00.PNG)
+
+
+
