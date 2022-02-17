@@ -1,6 +1,6 @@
 # On Firefox
 
-The beta version of Plus extension for firefox can be downloaded from [here](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/addon/Plus.xpi)
+The beta version of Plus extension for firefox can be downloaded from [here](https://github.com/Nick-1979/polkadot-Js-Plus-extension/raw/master/packages/extension-plus/addon/Plus.xpi)
  - open downloaded file with firefox
 
 
