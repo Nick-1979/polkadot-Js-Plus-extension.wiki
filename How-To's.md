@@ -22,7 +22,7 @@ After a little while, depend on the network response time, transaction will be d
 ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer02.PNG)
 
 ### Transactions' history
-Those can be seen from the account page, which shows transactions detail, status, failure reason  if transaction failed, and a link to Subscan for more info.
+It can be accessed from the account page, which shows transactions history including transaction type, status, failure reason, time and date and a link to each transaction detail, as well as a Subscan link for more info..
 
 ![transaction history page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionHistory00.PNG)
 
