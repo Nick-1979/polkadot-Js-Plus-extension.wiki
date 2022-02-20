@@ -40,7 +40,7 @@ Now, you can easily stake using the Polkadot JS Plus extension. you just need en
 
 ![stake page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/stake00.PNG)
 
-View your nominated validators info, even edit the list of the validators.
+View your nominated validators info, even edit the list of the validators or stop nominations. helpful notifications are also available such as oversubscriptions, no active nomination, etc. 
 
 ![nominated validators page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/nominatedValidators00.PNG)
 
