@@ -4,7 +4,7 @@ It shows the list of all accounts and their balances (total and available and US
 ![accounts page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/accountsPage00.PNG)
 
 ### To Transfer funds
-First add a recipient, you can even choose a recipient from you own accounts to transfer between your accounts:
+Add a recipient, can be chosen from local accounts to transfer between your accounts or enter a recipient on the same chain manually:
 
 ![add recipient page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/addRecepiet00.PNG)
 
