@@ -14,7 +14,7 @@ The following features are/will be available in Plus:
 * View an address as QR code
 * Easy staking (including Staking / unstaking / redeem funds and also edit nominated validator list)
 * Contribute in crowd loans
-* Governance
+* Governance (tbd)
 
 # ![polkadot{.js} plus extension intro](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/intro.png)
 
