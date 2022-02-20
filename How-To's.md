@@ -8,7 +8,7 @@ Add a recipient, can be chosen from local accounts to transfer between your acco
 
 ![add recipient page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/addRecepiet00.PNG)
 
-While Choosing an amount to transfer, the extension shows appropriate alerts based on your input. Click on Safe Max to withdraw all from your account while still keeping your account active.
+While Choosing an amount to transfer, the extension shows appropriate alerts based on your input. Max and All buttons are available to withdraw Max/All amounts from your account.
 
 ![transfer funds page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transferFunds00.PNG)
 
