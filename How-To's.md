@@ -14,12 +14,12 @@ While Choosing an amount to transfer, the extension shows appropriate alerts bas
 
 In transaction confirmation page, confirm the transaction to broadcast it on the blockchain by entering your sending account's password.
 
-![confirm transaction page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransaction00.PNG)
+![confirm transaction page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer00.PNG)
 
 After a little while, depend on the network response time, transaction will be done, you see the following page and your balance(s) are updated.
 
-<!-- ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionDone0100.PNG) -->
-![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionDone0200.PNG)
+<!-- ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer01.PNG) -->
+![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer02.PNG)
 
 ### Transactions' history
 Those can be seen from the account page, which shows transactions detail, status, failure reason  if transaction failed, and a link to Subscan for more info.
