@@ -53,7 +53,7 @@ Finally confirm staking/unstaking/redeem similarly.
 ![confirm staking page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmStaking00.PNG)
 
 ### Crowd loans
-Contribution in crowd loans now is possible via the extension, go to 'contribute in crowd loans' menu:
+Contribution in crowd loans now is possible via the extension, go to 'contribute in crowdloans' menu:
 
 ![contribute in crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
  
