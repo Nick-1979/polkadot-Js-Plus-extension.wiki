@@ -35,7 +35,7 @@ Once added, you can create an account (via a generated seed) or import via an ex
 
      add network info of westend to '@substrate/ss58-registry/index.js':
 
-         `{ "prefix": 42,
+         `{     "prefix": 42,
 		"network": "westend",
 		"displayName": "Westend",
 		"symbols": [
@@ -45,8 +45,7 @@ Once added, you can create an account (via a generated seed) or import via an ex
 			12
 		],
 		"standardAccount": "*25519",
-		"website": "https://polkadot.network"
-  }`
+		"website": "https://polkadot.network" }`
 
 
 * To run unit tests use: 
