@@ -46,7 +46,7 @@ Once added, you can create an account (via a generated seed) or import via an ex
 		],
 		"standardAccount": "*25519",
 		"website": "https://polkadot.network"
-	}`
+          }`
 
 
 * To run unit tests use: 
