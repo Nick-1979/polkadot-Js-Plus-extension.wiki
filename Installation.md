@@ -32,7 +32,7 @@ Once added, you can create an account (via a generated seed) or import via an ex
      add genesis of wetend to '@polkadot/networks/genesis.js': 
           `westend:['0xe143f23803ac50e8f6f8e62695d1ce9e4e1d68aa36c1cd2cfd15340213f3423e'] `
 
-     add network info of westend to '@polkadot/networks/substrate.js':
+     add network info of westend to '@substrate/ss58-registry/index.js':
   `{
 		"prefix": 42,
 		"network": "westend",
