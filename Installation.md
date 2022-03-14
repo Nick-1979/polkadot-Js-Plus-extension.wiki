@@ -27,7 +27,7 @@ Once added, you can create an account (via a generated seed) or import via an ex
 
 * Test on Westend blockchain is possible via the provided add-on. To receive some westies (Westend's native token) for a created account use [Westend Faucet](https://matrix.to/#/#westend_faucet:matrix.org)
 
-* To build the extension on your own, Westend genesis and info needs to be added to the corresponding files:
+* To build the extension on your own, Westend genesis and info needs to be added to the corresponding files ( the files are located in node_modules folder in the root of project):
 
      add genesis of wetend to '@polkadot/networks/genesis.js': 
 
