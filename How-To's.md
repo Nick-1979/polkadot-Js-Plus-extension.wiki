@@ -58,7 +58,10 @@ Contribution in crowd loans now is possible via the extension, go to 'contribute
 ![contribute in crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
  
 Choose the relay chain, view active auction and bids, and also active crowd loans, select one:
+#### Auction
+
 ![view active auction and bids](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/auction.PNG)
+#### Crowdloans
 
 ![view available crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/crowdloans00.PNG)
  
