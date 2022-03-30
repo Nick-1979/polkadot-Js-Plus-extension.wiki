@@ -48,7 +48,7 @@ Nominate validators automatically or select them yourself.
 
 ![select validators page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/selectValidators00.PNG)
 
-Finally confirm staking/unstaking/redeem similarly.
+Finally confirm staking/unstaking/redeem/nominations or TUNE UP similarly.
 
 ![confirm staking page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmStaking00.PNG)
 
