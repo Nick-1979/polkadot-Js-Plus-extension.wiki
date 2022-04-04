@@ -77,5 +77,8 @@ Kusama and Polkadot governance is accessible via account menu.
 ![governance index](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance1.PNG)
 
 #### Referendums
-All active referendums are listed with useful information are available via Democracy menu, where every token holder can vote.
+All active referendums listed with useful information are available via Democracy menu, where every token holder can vote.
+
 ![referendums list](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/referendums.PNG)
+
+![vote referendums](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/voteReferendum.PNG)
