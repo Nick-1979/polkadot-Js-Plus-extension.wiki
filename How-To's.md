@@ -52,16 +52,16 @@ Finally confirm staking/unstaking/redeem/nominations or TUNE UP similarly.
 
 ![confirm staking page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmStaking00.PNG)
 
-### Crowd loans
+### Crowdloans
 Contribution in crowd loans now is possible via the extension, go to 'crowdloans' menu:
 
-![contribute in crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
+![contribute to crowdloans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
  
 Choose the relay chain, view active auction and bids, and also active crowd loans, select one:
 #### Auction
 
 ![view active auction and bids](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/auction.PNG)
-#### Crowdloans
+#### Contribute to crowdloans
 
 ![view available crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/crowdloans00.PNG)
  
@@ -76,4 +76,6 @@ Kusama and Polkadot governance is accessible via account menu.
 
 ![governance index](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance1.PNG)
 
-
+#### Democracy referendums
+All active referendums are listed with useful information, where every token holder can vote.
+![referendums list](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/referendums.PNG)
