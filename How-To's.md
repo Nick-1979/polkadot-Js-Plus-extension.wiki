@@ -72,6 +72,8 @@ Do contribute and confirm it.
 ### Governance
 Kusama and Polkadot governance is accessible via account menu.
 
-![governance](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance00.PNG)
+![governance menu](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance0.PNG)
+
+![governance index](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance1.PNG)
 
 
