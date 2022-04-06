@@ -82,3 +82,34 @@ All active referendums listed with useful information are available via Democrac
 ![referendums list](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/referendums.PNG)
 
 ![vote referendums](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/voteReferendum.PNG)
+
+#### Councils
+
+viewing council members/runners-up/candidates information, and voting them.
+
+![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/councillers.PNG)
+
+![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/voteCouncil.PNG)
+
+#### Motions
+
+viewing council motions information and links for more information.
+
+![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/motions.PNG)
+
+#### Treasury proposals
+
+viewing proposed proposals information and able to submit a new treasury proposal.
+
+![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/treasuryProposals.PNG)
+
+![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/submitTreasuryProposal.PNG)
+
+#### Tips
+
+viewing treasury tips information and able to propose a new tip.
+
+![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/tips.PNG)
+
+![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/proposeTip.PNG)
+
