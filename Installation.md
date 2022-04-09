@@ -25,15 +25,11 @@ Once added, you can create an account (via a generated seed) or import via an ex
 
 ## Testing
 
-* Test on Westend blockchain is possible via the provided add-on. To receive some westies (Westend's native token) for a created account use [Westend Faucet](https://matrix.to/#/#westend_faucet:matrix.org)
+* Test on Westend blockchain:
 
-* To build the extension on your own, Westend genesis and info needs to be added to the corresponding files ( the files are located in node_modules folder in the root of project):
+   - It is possible via the provided [add-on](https://addons.mozilla.org/en-US/firefox/addon/polkadot-js-plus-extension/). To receive some westies (Westend's native token) for a created account use [Westend Faucet](https://matrix.to/#/#westend_faucet:matrix.org)
 
-     add genesis of wetend to '@polkadot/networks/genesis.js': 
-
-          `westend:['0xe143f23803ac50e8f6f8e62695d1ce9e4e1d68aa36c1cd2cfd15340213f3423e'] `
-
-     add network info of westend to '@substrate/ss58-registry/index.js':
+   - Or build the extension on your own, but it needs to append the following Westend network info to './node_modules/@substrate/ss58-registry/index.js') before build:
 
      `{
 		"prefix": 42,
@@ -50,5 +46,5 @@ Once added, you can create an account (via a generated seed) or import via an ex
 	}`
 
 
-* To run unit tests use: 
-`yarn test:plus`
+* To run unit tests 
+use: `yarn test:plus`
