@@ -2,8 +2,6 @@
 ***
 [Home](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki)
 
-[How to's](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's)
-
 [Installation](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/Installation)
 ***
 
