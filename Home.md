@@ -12,9 +12,9 @@ The following features currently available in Plus:
 * View balances in crypto and USD
 * Transfer funds
 * View an address as QR code
-* Easy staking (including Staking / unstaking / redeem funds and also edit nominated validator list)
-* Contribute in crowd loans
-* Governance
+* Easy staking (nominate/rebag/Stake/unstake/redeem funds and also edit nominated validator list)
+* View Auctions and contribute in crowdloans
+* Governance (vote referendums, second proposals, vote/unvote councils, propose treasury proposals and tips, etc.)
 
 # ![polkadot{.js} plus extension intro](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/intro.png)
 
