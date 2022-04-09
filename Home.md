@@ -7,14 +7,14 @@ Polkadot js plus extension, or for short Plus, is actually the original Polkadot
 
 Plus is based on Polkadot js extension, hence do whatever the original extension can do and get constantly updating with it. Both extensions can be run simultaneously, but with Plus you do not need to install the original extension, because Plus do whatever the original extension do even more.
 
-The following features are/will be available in Plus:
+The following features currently available in Plus:
 
 * View balances in crypto and USD
 * Transfer funds
 * View an address as QR code
 * Easy staking (including Staking / unstaking / redeem funds and also edit nominated validator list)
 * Contribute in crowd loans
-* Governance (tbd)
+* Governance
 
 # ![polkadot{.js} plus extension intro](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/intro.png)
 
