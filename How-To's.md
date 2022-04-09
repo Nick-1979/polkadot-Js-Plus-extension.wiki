@@ -1,3 +1,12 @@
+
+***
+[Home](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki)
+
+[How to's](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's)
+
+[Installation](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/Installation)
+***
+
 ### Accounts page
 It shows the list of all accounts and their balances (total, available, reserved and USD equivalents), which you have created/imported on Polkadot/Kusama blockchain and parachains. Moreover the transfer, refresh, QRcode and staking icon buttons allow to a user to easily access these new features. The orange staking button indicates that the account has some coins staked.
 
