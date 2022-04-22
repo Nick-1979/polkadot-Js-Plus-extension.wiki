@@ -23,7 +23,7 @@ In transaction confirmation page, confirm the transaction to broadcast it on the
 
 ![confirm transaction page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer00.PNG)
 
-After a little while, depend on the network response time, transaction will be done, you see the following page and your balance(s) are updated.
+After a little while, depending on the network response time, transaction will be done, you see the following page and your balance(s) are updated.
 
 <!-- ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer01.PNG) -->
 ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer02.PNG)
