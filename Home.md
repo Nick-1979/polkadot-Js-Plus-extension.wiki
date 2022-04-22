@@ -16,9 +16,8 @@ Plus is based on Polkadot js extension, and get constantly updating with it. Bot
 
 ### Motivation
 
-We don't want to rebuild the wheel, we just want to perfect it, standing on the shoulders of giants like "polkadot js extension" and make it user-friendlier for users.
-
-The reason why we have decided to work on this project is every day user comments on social medias that complain "why the extension does not show the balance?", "It is too complicated for new/average users to work with", "It is too abstract", " why should we go to another web site to work with the extension?", " how could contribute to the crowdloans via extension?", and so on. That's why we've decided to work on Plus extension to address such concenrs/requests of the polkadot community.
+We don't want to rebuild the wheel, we just want to perfect it, standing on the shoulders of giants like "Polkadot js extension" and make it user-friendlier for users.
+The reason why we have decided to work on this project is every day user comments on social medias that complain "why the extension does not show the balance?", "It is too complicated for new/average users to work with", "It is too abstract", " why should we go to another web site to work with the extension?", " how could contribute to the crowdloans via extension?", and so on. Hence we started to work on the Plus extension to address such concerns/requests of the Polkadot community.
 
 ### New features
 
