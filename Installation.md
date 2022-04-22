@@ -6,7 +6,7 @@
 
 # On Firefox
 
-The beta version of Plus extension for Firefox can be downloaded from [here](https://addons.mozilla.org/en-US/firefox/addon/polkadot-js-plus-extension/)
+The Firefox version of the Polkadot js Plus extension can be downloaded from [here](https://addons.mozilla.org/en-US/firefox/addon/polkadot-js-plus-extension/)
 
 
 # Development version
