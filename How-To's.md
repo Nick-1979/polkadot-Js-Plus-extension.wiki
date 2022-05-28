@@ -12,7 +12,7 @@ It shows the list of all accounts and their balances (total, available, reserved
 
 ![accounts page screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/accounts.png)
 
-### To Transfer funds
+# Transfer funds
 Add a recipient, can be chosen from local accounts to transfer between your accounts or enter a recipient on the same chain manually:
 
 ![add recipient page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/addRecepiet00.PNG)
@@ -30,7 +30,7 @@ After a little while, depending on the network response time, transaction will b
 <!-- ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer01.PNG) -->
 ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer02.PNG)
 
-### Transactions' history
+# Transactions' history
 It can be accessed from the account page, which shows transactions history including transaction type, status, failure reason, time and date and a link to each transaction detail, as well as a Subscan link for more info..
 
 ![transaction history page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionHistory00.PNG)
@@ -38,40 +38,49 @@ It can be accessed from the account page, which shows transactions history inclu
 ![transaction detail page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionHistory01.PNG)
 
 
-### QR code
+# QR code
 Entering the crypto address is error prone, so it is useful to use the QR code for scanning by a mobile wallet.
 
 ![Address QR code page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/addressQrCode00.PNG)
 
 
-### Easy staking
+# Easy staking
 Now, you can easily stake using the Polkadot JS Plus extension. There are two options for staking, solo and pool staking:
 
 ![staking index screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/stakingIndex.png)
 
-#### Solo Staking
+## Solo Staking
+### Stake solo
+
  For solo staking, you just need enter the amount you want to stake and choose auto mode, it will do the rest.
 
 ![stake page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/stake00.PNG)
+
+### Nominations
 
 View your nominated validators info, even edit the list of the validators or stop nominations. helpful notifications are also available such as oversubscriptions, no active nomination, etc. 
 
 ![nominated validators page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/nominatedValidators00.PNG)
 
+#### Validator selection
+
 Nominate validators automatically or select them yourself.
 
 ![select validators page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/selectValidators00.PNG)
+
+### Confirm staking
 
 Finally confirm staking/unstaking/redeem/nominations or TUNE UP similarly.
 
 ![confirm staking page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmStaking00.PNG)
 
-#### Pool staking
+## Pool staking
+### Stake
  In pool staking, at the first time you have two options, joining an existing pool or creating a new pool:
 
 ![pool staking 1st time screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/Stake1stTime.png)
 
-##### Join a pool
+#### Join a pool
 
 To join a pool, enter the stake amount and select a pool to join:
 
@@ -89,38 +98,38 @@ After the first selection between joining and creating a pool, you are a member 
 
 ![stake in pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/stake2ndTime.png)
 
-#### unstake from pool
+### unstake from pool
 
 To unstake some of already staked amount, just enter an amount and go to the confirm page:
 
 ![unstake from pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/unstake.png)
 
-#### pool Tab
+### pool Tab
 
 In the pool tab, the pool that the account is a member of is shown, where a pool authorized member can change the state of the pool.
 
 ![pool info tab screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/pool.png)
 
-#### pool nominations Tab
+### pool nominations Tab
 
 The selected validators of a pool is depicted here, where the poll's root and nominator roles can change/set those nominations.
 
 ![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/nominations.png)
 
-#### pool info Tab
+### pool info Tab
 
 Some useful information about pool staking is summarized in the tab such as minimum to join a pool and minimum to create a pool.
 
 ![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/infoTab.png)
 
 
-### Crowdloans
+## Crowdloans
 Contribution in crowd loans now is possible via the extension, go to 'crowdloans' menu:
 
 ![contribute to crowdloans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
  
 Choose the relay chain, view active auction and bids, and also active crowd loans, select one:
-#### Auction
+### Auction
 
 ![view active auction and bids](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/auction.PNG)
 #### Contribute to crowdloans
@@ -131,21 +140,21 @@ Do contribute and confirm it.
 
 ![confirm contribution page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmContribute00.PNG)
 
-### Governance
+## Governance
 Kusama/Polkadot governance is accessible via account menu.
 
 ![governance menu](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance0.PNG)
 
 ![governance index](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance1.PNG)
 
-#### Referendums
+### Referendums
 All active referendums listed with useful information are available via Democracy menu, where every token holder can vote.
 
 ![referendums list](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/referendums.PNG)
 
 ![vote referendums](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/voteReferendum.PNG)
 
-#### Councils
+### Councils
 
 viewing council members/runners-up/candidates information, and voting them.
 
