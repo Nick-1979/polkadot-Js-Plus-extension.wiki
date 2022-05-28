@@ -86,7 +86,7 @@ To join a pool, enter the stake amount and select a pool to join:
 
 ![join a Pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/joinPool.png)
 
-##### Create a pool
+#### Create a pool
 
 To create a pool, enter a pool name and stake amount. Some roles can also be defined such as pool nominator, or state toggler.
 
