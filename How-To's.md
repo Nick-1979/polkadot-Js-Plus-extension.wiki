@@ -45,11 +45,12 @@ Entering the crypto address is error prone, so it is useful to use the QR code f
 
 
 ### Easy staking
-Now, you can easily stake using the Polkadot JS Plus extension. There are two options for staking solo and pool staking:
+Now, you can easily stake using the Polkadot JS Plus extension. There are two options for staking, solo and pool staking:
 
 ![staking index screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/stakingIndex.png)
 
- For Solo staking, you just need enter the amount you want to stake and choose auto mode, it will do the rest.
+#### Solo Staking
+ For solo staking, you just need enter the amount you want to stake and choose auto mode, it will do the rest.
 
 ![stake page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/stake00.PNG)
 
@@ -64,6 +65,11 @@ Nominate validators automatically or select them yourself.
 Finally confirm staking/unstaking/redeem/nominations or TUNE UP similarly.
 
 ![confirm staking page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmStaking00.PNG)
+
+#### Pool staking
+ In pool staking, at the first time you have two options, joining an existing pool or creating a new pool:
+
+![poolstake1st time screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/Stake1stTime.png)
 
 ### Crowdloans
 Contribution in crowd loans now is possible via the extension, go to 'crowdloans' menu:
