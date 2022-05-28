@@ -81,12 +81,37 @@ To join a pool, enter the stake amount and select a pool to join:
 
 To create a pool, enter a pool name and stake amount. Some roles can also be defined such as pool nominator, or state toggler.
 
-![create a pool creenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/createPool.png)
+![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/createPool.png)
 
-#### pool stake
+#### stake in pool
+
 After the first selection between joining and creating a pool, you are a member of a pool, hence can increase your stake amount:
 
-![create a pool creenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/stake2ndTime.png)
+![stake in pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/stake2ndTime.png)
+
+#### unstake from pool
+
+To unstake some of already staked amount, just enter an amount and go to the confirm page:
+
+![unstake from pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/unstake.png)
+
+#### pool Tab
+
+In the pool tab, the pool that the account is a member of is shown, where a pool authorized member can change the state of the pool.
+
+![pool info tab screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/pool.png)
+
+#### pool nominations Tab
+
+The selected validators of a pool is depicted here, where the poll's root and nominator roles can change/set those nominations.
+
+![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/nominations.png)
+
+#### pool info Tab
+
+Some useful information about pool staking is summarized in the tab such as minimum to join a pool and minimum to create a pool.
+
+![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/infoTab.png)
 
 
 ### Crowdloans
