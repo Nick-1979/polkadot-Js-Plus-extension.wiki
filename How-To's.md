@@ -92,31 +92,31 @@ To create a pool, enter a pool name and stake amount. Some roles can also be def
 
 ![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/createPool.png)
 
-#### stake in pool
+#### Stake in pool
 
 After the first selection between joining and creating a pool, you are a member of a pool, hence can increase your stake amount:
 
 ![stake in pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/stake2ndTime.png)
 
-### unstake from pool
+### Unstake from pool
 
 To unstake some of already staked amount, just enter an amount and go to the confirm page:
 
 ![unstake from pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/unstake.png)
 
-### pool Tab
+### Pool Tab
 
 In the pool tab, the pool that the account is a member of is shown, where a pool authorized member can change the state of the pool.
 
 ![pool info tab screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/pool.png)
 
-### pool nominations Tab
+### Pool nominations
 
 The selected validators of a pool is depicted here, where the poll's root and nominator roles can change/set those nominations.
 
 ![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/nominations.png)
 
-### pool info Tab
+### Pool info
 
 Some useful information about pool staking is summarized in the tab such as minimum to join a pool and minimum to create a pool.
 
