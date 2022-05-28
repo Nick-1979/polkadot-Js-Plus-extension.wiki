@@ -79,9 +79,14 @@ To join a pool, enter the stake amount and select a pool to join:
 
 ##### Create a pool
 
-To create a pool, enter a pool name and stake amount:
+To create a pool, enter a pool name and stake amount. Some roles can also be defined such as pool nominator, or state toggler.
 
 ![create a pool creenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/createPool.png)
+
+#### pool stake
+After the first selection between joining and creating a pool, you are a member of a pool, hence can increase your stake amount:
+
+![create a pool creenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/stake2ndTime.png)
 
 
 ### Crowdloans
