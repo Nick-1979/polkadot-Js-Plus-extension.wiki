@@ -43,7 +43,11 @@ Entering the crypto address is error prone, so it is useful to use the QR code f
 
 
 ### Easy staking
-Now, you can easily stake using the Polkadot JS Plus extension. you just need enter the amount you want to stake and choose auto mode, it will do the rest.
+Now, you can easily stake using the Polkadot JS Plus extension. There are two options for staking solo and pool staking:
+
+![staking index screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/stakingIndex.png)
+
+ For Solo staking, you just need enter the amount you want to stake and choose auto mode, it will do the rest.
 
 ![stake page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/stake00.PNG)
 
