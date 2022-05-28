@@ -112,7 +112,7 @@ In the pool tab, the pool that the account is a member of is shown, where a pool
 
 ### Pool nominations
 
-The selected validators of a pool is depicted here, where the poll's root and nominator roles can change/set those nominations.
+The selected validators of a pool is depicted here, where the pool's root and nominator roles can change/set those nominations.
 
 ![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/nominations.png)
 
