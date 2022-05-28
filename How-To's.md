@@ -82,13 +82,13 @@ Finally confirm staking/unstaking/redeem/nominations or TUNE UP similarly.
 
 #### Join a pool
 
-To join a pool, enter the stake amount and select a pool to join:
+To join a pool, enter the stake amount and select a pool to join, hit next, confirm your choice in the confirmation page.
 
 ![join a Pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/joinPool.png)
 
 #### Create a pool
 
-To create a pool, enter a pool name and stake amount. Some roles can also be defined such as pool nominator, or state toggler.
+To create a pool, enter a pool name and stake amount. Some roles can also be defined such as pool nominator, or state toggler, then click next and go to confirm page.
 
 ![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/createPool.png)
 
