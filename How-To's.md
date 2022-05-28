@@ -69,7 +69,20 @@ Finally confirm staking/unstaking/redeem/nominations or TUNE UP similarly.
 #### Pool staking
  In pool staking, at the first time you have two options, joining an existing pool or creating a new pool:
 
-![poolstake1st time screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/Stake1stTime.png)
+![pool staking 1st time screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/Stake1stTime.png)
+
+##### Join a pool
+
+To join a pool, enter the stake amount and select a pool to join:
+
+![join a Pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/joinPool.png)
+
+##### Create a pool
+
+To create a pool, enter a pool name and stake amount:
+
+![create a pool creenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/createPool.png)
+
 
 ### Crowdloans
 Contribution in crowd loans now is possible via the extension, go to 'crowdloans' menu:
