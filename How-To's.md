@@ -187,5 +187,7 @@ viewing treasury tips information and able to propose a new tip.
 
 ![view tips](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/tips.PNG)
 
+Proposing a new tip, by determining the beneficiary address and set a reason, while considering report deposit.
+
 ![propose a tip](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/proposeTip.PNG)
 
