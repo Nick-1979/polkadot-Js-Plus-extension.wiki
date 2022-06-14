@@ -161,6 +161,8 @@ viewing council members/runners-up/candidates information, and voting them.
 
 ![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/councillers.PNG)
 
+Enter a vote value, and select the members, note the order is important, also consider the voting bond.
+
 ![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/voteCouncil.PNG)
 
 #### Motions
