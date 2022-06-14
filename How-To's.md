@@ -129,13 +129,15 @@ Contribution in crowd loans now is possible via the extension, go to 'crowdloan'
 ![contribute to crowdloans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
  
 ### Auction
+Auction information and the bids if there is one will be shown.
 
 ![view active auction and bids](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/auction.PNG)
 #### Contribute to crowdloans
+Choose an active crowdloan and hit next button.
 
 ![view available crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/crowdloans00.PNG)
  
-Do contribute and confirm it.
+Enter the contribution amount, consider the minimum, and confirm it.
 
 ![confirm contribution page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmContribute00.PNG)
 
