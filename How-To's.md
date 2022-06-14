@@ -177,7 +177,7 @@ viewing proposed proposals information and able to submit a new treasury proposa
 
 Determine a beneficiary account and enter the requested amount, consider the collateral to submit a treasury proposal.
 
-![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/submitTreasuryProposal.PNG)
+![council members](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/submitTreasuryProposal.PNG)
 
 #### Tips
 
