@@ -167,17 +167,17 @@ viewing council members/runners-up/candidates information, and voting them.
 
 viewing council motions information and links for more information.
 
-![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/motions.PNG)
+![view motions](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/motions.PNG)
 
 #### Treasury proposals
 
 viewing proposed proposals information and able to submit a new treasury proposal.
 
-![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/treasuryProposals.PNG)
+![ view treasury proposal](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/treasuryProposals.PNG)
 
 Determine a beneficiary account and enter the requested amount, consider the collateral to submit a treasury proposal.
 
-![council members](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/submitTreasuryProposal.PNG)
+![submit treasury proposal](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/submitTreasuryProposal.PNG)
 
 #### Tips
 
