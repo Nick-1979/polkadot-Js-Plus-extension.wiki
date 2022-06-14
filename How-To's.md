@@ -124,7 +124,7 @@ Some useful information about pool staking is summarized in the tab such as mini
 
 
 ## Crowdloans
-Contribution in crowd loans now is possible via the extension, go to 'crowdloans' menu:
+Contribution in crowd loans now is possible via the extension, go to 'crowdloan' menu:
 
 ![contribute to crowdloans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
  
