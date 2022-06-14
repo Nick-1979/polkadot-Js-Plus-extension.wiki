@@ -183,7 +183,7 @@ Determine a beneficiary account and enter the requested amount, consider the col
 
 viewing treasury tips information and able to propose a new tip.
 
-![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/tips.PNG)
+![view tips](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/tips.PNG)
 
-![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/proposeTip.PNG)
+![propose a tip](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/proposeTip.PNG)
 
