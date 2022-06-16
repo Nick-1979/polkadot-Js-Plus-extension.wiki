@@ -35,7 +35,7 @@ Once added, you can create an account (via a generated seed) or import via an ex
 
    - It is possible via the provided [add-on](https://addons.mozilla.org/en-US/firefox/addon/polkadot-js-plus-extension/). To receive some westies (Westend's native token) for a created account use [Westend Faucet](https://matrix.to/#/#westend_faucet:matrix.org)
 
-   - Or build the extension on your own, but it needs to append the following Westend network info to './node_modules/@substrate/ss58-registry/index.js') before build:
+   - Or build the extension on your own, but it needs to append the following Westend network info to './node_modules/@substrate/ss58-registry/esm/index.js') before build:
 
      `{
 		"prefix": 42,
