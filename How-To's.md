@@ -153,6 +153,9 @@ All active referendums listed with useful information are available via Democrac
 
 ![referendums list](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/referendums.PNG)
 
+#### Vote a referendum
+Enter a vote value and determine the lock period for that amount, then enter the password to confirm your vote.
+
 ![vote referendums](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/voteReferendum.PNG)
 
 ### Councils
