@@ -124,7 +124,7 @@ Some useful information about pool staking is summarized in the tab such as mini
 
 ### Reward decision
 
-your claimable rewards, can be claimed or staked again. by clicking on the dots near the "rewards" label, which show your already claimable amount, you can decide what you want to do with your claimables.
+your claimable rewards, can be claimed or staked again. By clicking on the dots near the "rewards" label, which shows your already claimable amount, you can choose what you want to do with your claimable.
 
 ![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/rewardDecision.png)
 
