@@ -94,7 +94,7 @@ To create a pool, enter a pool name and stake amount. Some roles can also be def
 
 #### Stake in pool
 
-After the first selection between joining and creating a pool, you are a member of a pool, hence can increase your stake amount:
+After the first selection between joining and creating a pool, you will be a member of the pool. Afterwards, when you want to increase your stake amount, you can go to the stake tab:
 
 ![stake in pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/stake2ndTime.png)
 
