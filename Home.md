@@ -27,7 +27,7 @@ The following features are currently available in the Polkadot js Plus extension
 * [Transfer funds](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#to-transfer-funds)
 * [Transaction history](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#transactions-history)
 * [View an address as QR code](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#qr-code)
-* [Easy staking](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#easy-staking) (nominate/rebag/Stake/unstake/redeem funds and also edit nominated validator list)
+* [Easy staking](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#easy-staking) (Solo and Pool Staking)
 * [Crowdloans ](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#crowdloans)(View Auctions and contribute to Crowdloans)
 * [Governance ](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#governance)(vote referendums, second proposals, vote/unvote councils, propose treasury proposals and tips, etc.)
 
