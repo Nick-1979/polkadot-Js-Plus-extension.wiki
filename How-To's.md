@@ -122,6 +122,11 @@ Some useful information about pool staking is summarized in the tab such as mini
 
 ![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/infoTab.png)
 
+### Reward decision
+
+your claimable rewards, can be claimed or staked again. by clicking on the dots near the "rewards" label, which show your already claimable amount, you can decide what you want to do with your claimables.
+
+![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/rewardDecision.png)
 
 ## Crowdloans
 Contribution in crowd loans now is possible via the extension, go to 'crowdloan' menu:
