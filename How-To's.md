@@ -106,7 +106,7 @@ To unstake some of already staked amount, just enter an amount and go to the con
 
 ### Pool Tab
 
-In the pool tab, the pool that the account is a member of is shown, where a pool authorized member can change the state of the pool.
+The pool tab shows the pool in which the account is a member, where an authorized pool member can change the status of the pool.
 
 ![pool info tab screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/pool.png)
 
