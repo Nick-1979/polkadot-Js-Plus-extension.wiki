@@ -124,6 +124,12 @@ Some useful information about pool staking is summarized in the tab such as mini
 
 ### Reward decision
 
+Any actions which needs to be applied on-chain needs users' confirmation. Fore example in the following photo you see the confirmation page of  pool state changing to destroying.
+
+![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/confirmDestroying.png)
+
+### Confirm page
+
 your claimable rewards, can be claimed or staked again. By clicking on the dots near the "rewards" label, which shows your already claimable amount, you can choose what you want to do with your claimable.
 
 ![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/rewardDecision.png)
