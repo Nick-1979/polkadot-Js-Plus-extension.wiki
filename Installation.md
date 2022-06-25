@@ -13,7 +13,7 @@ The Firefox version of the Polkadot js Plus extension can be downloaded from [he
 
 Steps to build the extension and view your changes in a browser:
 
-1. Build via `yarn build` or `yarn watch`
+1. Install dependencies using `yarn` then build via `yarn build` or `yarn watch`
 2. Install the extension
   - Chrome:
     - go to `chrome://extensions/`
@@ -52,5 +52,4 @@ Once added, you can create an account (via a generated seed) or import via an ex
 	}`
 
 
-* To run unit tests 
-use: `yarn test:plus`
+* To run unit tests, first install dependencies using `yarn` then use: `yarn test:plus`
