@@ -134,6 +134,12 @@ Any actions which needs to be applied on-chain needs users' confirmation. Fore e
 
 ![create a pool screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/staking/pool/confirmDestroying.png)
 
+### How can leave a pool
+
+To completely leave a pool, if you are just a member (not root) of a pool, you need to unstake all of your amounts first, then wait for unlocking period which is 7 days on Kusama and 28 days on Polkadot. After that your tokens will be redeemable. After redeeming your tokens using the button next to the redeemable label, and confirm it, you will leave the pool. 
+
+Notice, if you are the root of a pool, you need to change the state of the pool to destroying first, then after leaving all members, the root can leave the pool too, by unstaking and then redeeming. 
+
 ## Crowdloans
 Contribution in crowd loans now is possible via the extension, go to 'crowdloan' menu:
 
