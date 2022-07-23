@@ -220,4 +220,4 @@ To be able to recover your lost account, you account should be a recoverable acc
 ## Make recoverable
 To make your account recoverable, go to social recovery menu for your account:
 
-![social recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/SocialRecoveryMenu.PNG)
+![social recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/SocialRecoveryMenu.png)
