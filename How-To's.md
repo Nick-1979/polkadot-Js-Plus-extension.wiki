@@ -220,12 +220,18 @@ To be able to recover your lost account, you account should be a recoverable acc
 ## Make recoverable
 To make your account recoverable, go to social recovery menu for your account:
 
-![social recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/SocialRecoveryMenu.png)
+![social recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/socialRecoveryMenu.png)
+
+As you can see, you have two options, configure your account or Rescue another account, now select "Configure my account":
 
 ![social recovery index](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/index.png)
 
-as you can see, you have two options, configure your account or Rescue another account, now select "Configure my account":
+In configuration tab, you can configure your account to be recoverable by:
+a) adding some friends' account, which will help to recover the account when needed
+b) determining a threshold for friend's vouch , which means the number of vouches that is to be reached to recover the account
+c) fill in a delay period in day, that is the delay after a recovery attempt is initialized that needs to pass before the account can be recovered
 
 ![social recovery configure](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/configurationTab.png)
 
+![social recovery configure](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/addFriend.png)
 
