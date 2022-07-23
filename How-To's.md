@@ -235,16 +235,29 @@ In configuration tab, you can configure your account to be recoverable by:
 
 ![social recovery configure](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/configurationTab.png)
 
-![social recovery configure](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/addFriend.png)
+![social recovery add friend](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/addFriend.png)
 
-![social recovery configure](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/makeRecoverable.png)
+![social recovery make recoverable](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/makeRecoverable.png)
 
-when you complete the make recoverable form you can submit it by entering your password and hit the confirm button, note some token will be deposited to making your account recoverable, the deposit also depends on the number of friends you have selected.
+when you complete the make recoverable form you can submit it by entering your password and hit the confirm button, note some tokens will be deposited to making your account recoverable, the amount of deposit depends on the number of friends you have selected.
 
-![social recovery configure](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmMakingRecoverable.png)
+![social recovery confirm making recoverable](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmMakingRecoverable.png)
 
-#Remove recovery
+##Remove recovery
 
 For any reason, if you do not want your account be recoverable, you can go to configuration tab and remove recovery which will unlock your deposit.
 
-![social recovery configure](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/removeRecovery.png)
+![social recovery remove recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/removeRecovery.png)
+
+When an account is recoverable we show a green shield icon next to that account in Accounts page:
+
+![social recovery greenshield](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/accountPage.png)
+
+
+# Rescue another account
+
+If you lost your account, you need to create a new account, which we call rescuer, and choose "Rescue another account" option in social recovery.
+Afterwards, you see two options:
+
+![social recovery rscue](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAnotherAccount.png)
+
