@@ -261,3 +261,11 @@ Afterwards, you see two options:
 
 ![social recovery rscue](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAnotherAccount.png)
 
+## As a Rescuer
+
+As a rescuer, at the first step, you need to initiate the recovery process for the lost account, and confirm it.
+
+![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep1.png)
+
+![social recovery confirm initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmInitiateRecovery.png)
+
