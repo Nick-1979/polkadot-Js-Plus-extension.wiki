@@ -140,16 +140,16 @@ To completely leave a pool, if you are just a member (not root) of a pool, you n
 
 Notice, if you are the root of a pool, you need to change the state of the pool to destroying first, then after leaving all the members, the root can leave the pool too, by unstaking and then redeeming. 
 
-## Crowdloans
+# Crowdloans
 Contribution in crowd loans now is possible via the extension, go to 'crowdloan' menu:
 
 ![contribute to crowdloans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
  
-### Auction
+## Auction
 Auction information and the bids if there is one will be shown.
 
 ![view active auction and bids](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/auction.PNG)
-#### Contribute to crowdloans
+### Contribute to crowdloans
 Choose an active crowdloan and hit next button.
 
 ![view available crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/crowdloans00.PNG)
@@ -158,24 +158,24 @@ Enter the contribution amount, consider the minimum, and confirm it.
 
 ![confirm contribution page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmContribute00.PNG)
 
-## Governance
+# Governance
 Kusama/Polkadot governance is accessible via account menu.
 
 ![governance menu](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance0.PNG)
 
 ![governance index](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance1.PNG)
 
-### Referendums
+## Referendums
 All active referendums listed with useful information are available via Democracy menu, where every token holder can vote.
 
 ![referendums list](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/referendums.PNG)
 
-#### Vote a referendum
+### Vote a referendum
 Enter a vote value and determine the lock period for that amount, then enter the password to confirm your vote.
 
 ![vote referendums](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/voteReferendum.PNG)
 
-### Councils
+## Councils
 
 viewing council members/runners-up/candidates information, and voting them.
 
@@ -185,13 +185,13 @@ Enter a vote value, and select the members, note the order is important, also co
 
 ![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/voteCouncil.PNG)
 
-#### Motions
+### Motions
 
 viewing council motions information and links for more information.
 
 ![view motions](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/motions.PNG)
 
-#### Treasury proposals
+### Treasury proposals
 
 viewing proposed proposals information and able to submit a new treasury proposal.
 
@@ -201,7 +201,7 @@ Determine a beneficiary account and enter the requested amount, consider the col
 
 ![submit treasury proposal](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/submitTreasuryProposal.PNG)
 
-#### Tips
+### Tips
 
 viewing treasury tips information and able to propose a new tip.
 
@@ -211,4 +211,13 @@ Proposing a new tip, by determining the beneficiary address and set a reason, wh
 
 ![propose a tip](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/proposeTip.PNG)
 
-### Social recovery
+# Social recovery
+
+Managing your own private keys is a difficult task. The average person doesn’t want to spend multiple hours to ensure the security of their keys. This leads to people having difficulties to join the blockchain space or even worse leads to the loss of funds. Social recovery is the solution. It allows users to recover their accounts if their key or other authentication mechanism has been lost. 
+
+To be able to recover your lost account, you account should be a recoverable account.
+
+## Make recoverable
+To make your account recoverable, go to social recovery menu for your account:
+
+![social recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/SocialRecoveryMenu.PNG)
