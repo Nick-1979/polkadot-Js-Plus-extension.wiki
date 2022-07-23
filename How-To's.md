@@ -221,3 +221,11 @@ To be able to recover your lost account, you account should be a recoverable acc
 To make your account recoverable, go to social recovery menu for your account:
 
 ![social recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/SocialRecoveryMenu.png)
+
+![social recovery index](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/index.png)
+
+as you can see, you have two options, configure your account or Rescue another account, now select "Configure my account":
+
+![social recovery configure](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/configurationTab.png)
+
+
