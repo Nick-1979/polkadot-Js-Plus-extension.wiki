@@ -211,3 +211,4 @@ Proposing a new tip, by determining the beneficiary address and set a reason, wh
 
 ![propose a tip](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/proposeTip.PNG)
 
+### Social recovery
