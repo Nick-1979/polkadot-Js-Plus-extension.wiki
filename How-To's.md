@@ -245,7 +245,7 @@ when you complete the make recoverable form you can submit it by entering your p
 
 ## Remove recovery
 
-For any reason, if you do not want your account be recoverable, you can go to configuration tab and remove recovery which will unlock your deposit.
+For whatever reason, if you don't want your account to be recoverable, you can go to the configuration tab and remove recovery, which will unlock your deposit.
 
 ![social recovery remove recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/removeRecovery.png)
 
