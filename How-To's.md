@@ -245,7 +245,7 @@ when you complete the make recoverable form you can submit it by entering your p
 
 ![social recovery confirm making recoverable](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmMakingRecoverable.png)
 
-## Remove Recovery
+#### Remove Recovery
 
 For whatever reason, if you don't want your account to be recoverable, you can go to the configuration tab and remove recovery, which will unlock your deposit.
 
@@ -263,7 +263,7 @@ Afterwards, you see two options:
 
 ![social recovery rscue](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAnotherAccount.png)
 
-## As a Rescuer
+### As a Rescuer
 
 As a rescuer, at the first step, you need to initiate the recovery process for the lost account, and confirm it.
 
