@@ -217,15 +217,17 @@ Managing your own private keys is a difficult task. The average person doesn’t
 
 To be able to recover your lost account, you account should be a recoverable account.
 
-## Make recoverable
-
 To make your account recoverable, go to social recovery menu for your account:
 
 ![social recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/socialRecoveryMenu.png)
 
-As you can see, you have two options, configure your account or Rescue another account, now select "Configure my account":
+As you can see, you have two options, configure your account or Rescue another account, now select "Configure my account".
 
 ![social recovery index](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/index.png)
+
+## Configure My Account
+### Configuration tab
+#### Make Recoverable
 
 In configuration tab, you can configure your account to be recoverable by:
 
@@ -243,7 +245,7 @@ when you complete the make recoverable form you can submit it by entering your p
 
 ![social recovery confirm making recoverable](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmMakingRecoverable.png)
 
-## Remove recovery
+## Remove Recovery
 
 For whatever reason, if you don't want your account to be recoverable, you can go to the configuration tab and remove recovery, which will unlock your deposit.
 
@@ -254,7 +256,7 @@ When an account is recoverable, we show a green shield icon next to that account
 ![social recovery greenshield](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/accountPage.png)
 
 
-# Rescue another account
+## Rescue another account
 
 If you lost your account, you need to create a new account, which we call rescuer, and choose "Rescue another account" option in social recovery.
 Afterwards, you see two options:
