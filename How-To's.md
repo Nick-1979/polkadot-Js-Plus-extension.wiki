@@ -264,10 +264,17 @@ Afterwards, you see two options:
 ![social recovery rscue](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAnotherAccount.png)
 
 ### As a Rescuer
+#### Step 1: Initiate Recovery Process
 
 As a rescuer, at the first step, you need to initiate the recovery process for the lost account, and confirm it.
 
 ![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep1.png)
 
 ![social recovery confirm initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmInitiateRecovery.png)
+
+#### Step 2: Wait for Conditions
+
+After successfully initiation the recovery process, you need to wait until the condition(s) will be met. you need to wait for the delay period to be passed and also receive more or equal vouches from lost account's friends.
+
+![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep2.png)
 
