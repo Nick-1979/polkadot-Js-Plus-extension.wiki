@@ -250,6 +250,7 @@ For whatever reason, if you don't want your account to be recoverable, you can g
 ![social recovery remove recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/removeRecovery.png)
 
 When an account is recoverable we show a green shield icon next to that account in Accounts page:
+When an account is recoverable, we show a green shield icon next to that account on the Accounts page:
 
 ![social recovery greenshield](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/accountPage.png)
 
