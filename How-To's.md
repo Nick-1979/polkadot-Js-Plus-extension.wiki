@@ -274,7 +274,7 @@ As a rescuer, at the first step, you need to initiate the recovery process for t
 
 #### Step 2: Wait for Conditions
 
-After successfully initiation the recovery process, you need to wait until the condition(s) will be met. you need to wait for the delay period to be passed and also receive more or equal vouches from lost account's friends.
+After successfully initiation of the recovery process, you need to wait until the condition(s) will be met. You need to wait for the delay period to be passed and also receive enough vouches from friends of the lost account.
 
 ![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep2.png)
 
