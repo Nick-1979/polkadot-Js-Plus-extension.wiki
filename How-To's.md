@@ -283,8 +283,12 @@ After confirming the initiation of the recovery process, you need to wait until 
 
 #### Step 3: Withdraw from lost account
 
-After the wait step conditions will be met, the rescuer account turns to the proxy of the lost account an can't withdraw all the lost balances.
+After the wait step conditions are  met, the rescuer account become the proxy of the lost account, hence can withdraw all the lost account's balances.
 
 ![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep3.png)
 
+### As a Friend
 
+When a rescuer begins the process of recovering a lost account, some vouche are required by the friends of the lost account before the rescuer can take over the lost account. As a friend of a lost account, you can vouch that the lost account's address actually belongs to the rescuer account holder:
+
+![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/vouch.png)
