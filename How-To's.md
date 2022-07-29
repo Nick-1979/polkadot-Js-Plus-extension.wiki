@@ -263,6 +263,7 @@ Afterwards, you see two options, as a rescuer you have to do some steps. and as 
 
 ![social recovery rscue](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAnotherAccount.png)
 
+
 ### As a Rescuer
 
 A rescuer is who wants to recover a lost account. He needs to follows 3 steps as described below to rescue the lost account. 
@@ -287,8 +288,10 @@ After the wait step conditions are  met, the rescuer account become the proxy of
 
 ![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep3.png)
 
+
+
 ### As a Friend
 
-When a rescuer begins the process of recovering a lost account, some vouche are required by the friends of the lost account before the rescuer can take over the lost account. As a friend of a lost account, you can vouch that the lost account's address actually belongs to the rescuer account holder:
+When a rescuer begins the process of recovering a lost account, some vouche are required by the friends of the lost account before the rescuer can take over the lost account. As a friend of a lost account, you can vouch that the lost account's address actually belongs to the rescuer account holder. Therefore, a friend needs to go to social recovery menue, select " Save another account", and "As Friend" clicks on Vouch to view the following page:
 
 ![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/vouch.png)
