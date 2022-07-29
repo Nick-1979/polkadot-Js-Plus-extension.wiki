@@ -300,3 +300,8 @@ When a rescuer begins the process of recovering a lost account, some vouches are
 ![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/vouch.png)
 
 ![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmVouch.png)
+
+## Notice
+
+When someone initiates a recovery process for a potentially lost account we show a red beating shield alert besides that account in the accounts page:
+
