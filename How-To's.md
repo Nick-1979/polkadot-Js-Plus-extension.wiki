@@ -272,7 +272,7 @@ A rescuer is who wants to recover a lost account. He needs to follows 3 steps as
 
 As a rescuer, at the first step, you need to initiate the recovery process for the lost account, and confirm it. The rescuer needs to deposit some tokens, and in a successful recovery process, these tokens will be transferred to the lost account and can be withdrawn by the rescuer..
 
-![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep1.png)
+![social recovery rescue step 1](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep1.png)
 
 ![social recovery confirm initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmInitiateRecovery.png)
 
@@ -280,28 +280,29 @@ As a rescuer, at the first step, you need to initiate the recovery process for t
 
 After confirming the initiation of the recovery process, you need to wait until the recovery condition(s) will be met. You need to wait for the delay period to be passed and also receive enough vouchers from the friends of the lost account.
 
-![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep2.png)
+![social recovery rescue step 2](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep2.png)
 
 #### Step 3: Withdraw from lost account
 
 After the wait step conditions are  met, the rescuer account become the proxy of the lost account, hence can withdraw all the lost account's balances.
 
-![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep3.png)
+![social recovery rescue step 3](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep3.png)
 
-![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/withdraw.png)
-
-
+![social recovery step 3 withdraw](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/withdraw.png)
 
 
 ### As a Friend
 
 When a rescuer begins the process of recovering a lost account, some vouches are required by the friends of the lost account before the rescuer can take over the lost account. As a friend of a lost account, you can vouch that the lost account's address actually belongs to the rescuer account holder. Therefore, a friend needs to go to social recovery menu, select " Save another account", and as a Friend clicks on the "Vouch" button to view the following page:
 
-![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/vouch.png)
+![social recovery vouch](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/vouch.png)
 
-![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmVouch.png)
+![social recovery confirm vouch](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmVouch.png)
 
 ## Notice
 
-When someone initiates a recovery process for a potentially lost account we show a red beating shield alert besides that account in the accounts page:
+When a (Malicious) rescuer initiates a recovery process for a (potentially lost) account we show a red beating shield alert besides that (lost) account in the accounts page. The owner of that account can easily close the recovery process by clicking on that red alert button, and WITHDRAW the malicious rescuers deposit and kind of punish them.
 
+![social recovery red alert](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/accoutPageWithRedAlert.png)
+
+![social recovery close recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/closeRecovery.png)
