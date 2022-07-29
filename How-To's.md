@@ -221,7 +221,7 @@ To make your account recoverable, go to social recovery menu for your account:
 
 ![social recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/socialRecoveryMenu.png)
 
-As you can see, you have two options, configure your account or Rescue another account, now select "Configure my account".
+As you can see, you have two options, configure your account or Rescue another account, now select "Configure my account" to make your account recoverable. A recoverable account can be recovered any time you lost it with the help of your social friends.
 
 ![social recovery index](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/index.png)
 
