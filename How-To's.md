@@ -306,3 +306,5 @@ When a (Malicious) rescuer initiates a recovery process for a (potentially lost)
 ![social recovery red alert](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/accoutPageWithRedAlert.png)
 
 ![social recovery close recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/closeRecovery.png)
+
+![social recovery confirm close recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmCloseRecovery.png)
