@@ -265,7 +265,7 @@ Afterwards, you see two options, as a rescuer you have to do some steps. and as 
 
 ### As a Rescuer
 
-A rescuer is who wants to recover a lost account. He needs to follows 3 steps as follow to rescue the lost account. 
+A rescuer is who wants to recover a lost account. He needs to follows 3 steps as described below to rescue the lost account. 
 
 #### Step 1: Initiate Recovery Process
 
