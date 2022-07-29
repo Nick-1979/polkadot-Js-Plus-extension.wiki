@@ -226,7 +226,16 @@ As you can see, you have two options, configure your account or Rescue another a
 ![social recovery index](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/index.png)
 
 ## Configure My Account
+
+### Info tab
+
+Here you can find some useful information about the social recovery, like "The maximum amount of friends allowed in a recovery configuration".
+
+![social recovery info tab](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/infoTab.png)
+
+
 ### Configuration tab
+
 #### Make Recoverable
 
 In configuration tab, you can configure your account to be recoverable by:
