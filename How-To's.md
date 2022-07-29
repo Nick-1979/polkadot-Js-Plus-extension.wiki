@@ -259,14 +259,17 @@ When an account is recoverable, we show a green shield icon next to that account
 ## Rescue another account
 
 If you lost your account, you need to create a new account, which we call rescuer, and choose "Rescue another account" option in social recovery.
-Afterwards, you see two options:
+Afterwards, you see two options, as a rescuer you have to do some steps. and as a friend, needs to vouch for a recovery.
 
 ![social recovery rscue](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAnotherAccount.png)
 
 ### As a Rescuer
+
+A rescuer is who wants to recover a lost account. He needs to follows 3 steps as follow to rescue the lost account. 
+
 #### Step 1: Initiate Recovery Process
 
-As a rescuer, at the first step, you need to initiate the recovery process for the lost account, and confirm it.
+As a rescuer, at the first step, you need to initiate the recovery process for the lost account, and confirm it. The rescuer needs to deposit some tokens, and in a successful recovery process, these tokens will be transferred to the lost account and can be withdrawn by the rescuer..
 
 ![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep1.png)
 
@@ -274,7 +277,14 @@ As a rescuer, at the first step, you need to initiate the recovery process for t
 
 #### Step 2: Wait for Conditions
 
-After successfully initiation of the recovery process, you need to wait until the condition(s) will be met. You need to wait for the delay period to be passed and also receive enough vouches from friends of the lost account.
+After confirming the initiation of the recovery process, you need to wait until the recovery condition(s) will be met. You need to wait for the delay period to be passed and also receive enough vouchers from the friends of the lost account.
 
 ![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep2.png)
+
+#### Step 3: Withdraw from lost account
+
+After the wait step conditions will be met, the rescuer account turns to the proxy of the lost account an can't withdraw all the lost balances.
+
+![social recovery initiate recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep3.png)
+
 
