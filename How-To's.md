@@ -215,7 +215,7 @@ Proposing a new tip, by determining the beneficiary address and set a reason, wh
 
 Managing your own private keys is a difficult task. The average person doesn’t want to spend multiple hours to ensure the security of their keys. This leads to people having difficulties to join the blockchain space or even worse leads to the loss of funds. Social recovery is the solution. It allows users to recover their accounts if their key or other authentication mechanism has been lost. 
 
-To be able to recover your lost account, you account should be a recoverable account.
+To be able to recover your lost account, the account should be a recoverable account.
 
 To make your account recoverable, go to social recovery menu for your account:
 
