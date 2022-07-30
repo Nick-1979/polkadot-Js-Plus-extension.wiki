@@ -310,7 +310,7 @@ When a rescuer begins the process of recovering a lost account, some vouches are
 
 ## Notice
 
-When a (Malicious) rescuer initiates a recovery process for a (potentially lost) account we show a red beating shield alert besides that (lost) account in the accounts page. The owner of that account can easily close the recovery process by clicking on that red alert button, and WITHDRAW the malicious rescuers deposit and kind of punish them.
+When a (Malicious) rescuer initiates a recovery process for a (possibly lost) account we show a red beating shield alert besides that (lost) account in the accounts page. The owner of that account can easily close the recovery process by clicking on that red alert button, and WITHDRAW the malicious rescuers deposit and kind of punish them.
 
 ![social recovery red alert](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/accoutPageWithRedAlert.png)
 
