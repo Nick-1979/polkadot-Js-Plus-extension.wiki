@@ -302,7 +302,7 @@ After the wait step conditions are  met, the rescuer account become the proxy of
 
 ### As a Friend
 
-When a rescuer begins the process of recovering a lost account, some vouches are required by the friends of the lost account before the rescuer can take over the lost account. As a friend of a lost account, you can vouch that the lost account's address actually belongs to the rescuer account holder. Therefore, a friend needs to go to social recovery menu, select " Save another account", and as a Friend clicks on the "Vouch" button to view the following page:
+When a rescuer begins the process of recovering a lost account, some vouches are required by the friends of the lost account before the rescuer can take over the lost account. As a friend of a lost account, you can vouch that the lost account's address actually belongs to the rescuer account holder. Therefore, a friend needs to go to social recovery menu, select "Rescue another account", and as a Friend clicks on the "Vouch" button to view the following page:
 
 ![social recovery vouch](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/vouch.png)
 
