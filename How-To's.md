@@ -267,8 +267,7 @@ When an account is recoverable, we show a green shield icon next to that account
 
 ## Rescue another account
 
-If you lost your account, you need to create a new account, which we call rescuer, and choose "Rescue another account" option in social recovery.
-Afterwards, you see two options, as a rescuer you have to do some steps. and as a friend, needs to vouch for a recovery.
+If you lost your account, you need to create a new account, which we call rescuer, and choose "Rescue another account" option in social recovery. Here you see two options, as a rescuer you have to do some steps to recover a lost account, and as a friend you can vouch for a recovery.
 
 ![social recovery rscue](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAnotherAccount.png)
 
