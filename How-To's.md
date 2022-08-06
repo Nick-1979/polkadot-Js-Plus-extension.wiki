@@ -292,7 +292,7 @@ After confirming the initiation of the recovery process, you need to wait until 
 
 #### Step 3: Withdraw from lost account
 
-After the wait step conditions are  met, the rescuer account become the proxy of the lost account, hence can withdraw all the lost account's balances.
+After the waiting conditions are met, the rescuer account become the proxy of the lost account, hence can withdraw all the lost account's balances. If there are any malicious rescuers that started a recovery for the lost account, you withdraw their deposits too.
 
 ![social recovery rescue step 3](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/rescueAccountStep3.png)
 
