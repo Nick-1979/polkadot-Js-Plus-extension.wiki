@@ -250,7 +250,7 @@ In configuration tab, you can configure your account to be recoverable by:
 
 ![social recovery make recoverable](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/makeRecoverable.png)
 
-when you complete the make recoverable form you can submit it by entering your password and hit the confirm button, note some tokens will be deposited to make your account recoverable, the amount of deposit depends on the number of friends you have selected.
+when you have completed the make recoverable form you can submit it by entering your password and hit the confirm button. Some tokens will be deposited to make your account recoverable, the amount of deposit depends on the number of friends you have selected.
 
 ![social recovery confirm making recoverable](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmMakeRecoverable.png)
 
