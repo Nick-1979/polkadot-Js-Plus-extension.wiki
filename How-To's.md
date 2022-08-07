@@ -254,16 +254,16 @@ when you have completed the make recoverable form you can submit it by entering 
 
 ![social recovery confirm making recoverable](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/confirmMakeRecoverable.png)
 
+When an account is recoverable, we show a green shield icon next to that account on the Accounts page:
+
+![social recovery greenshield](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/accountPage.png)
+
+
 #### Remove Recovery
 
 For whatever reason, if you don't want your account to be recoverable, you can go to the configuration tab and remove recovery, which will unlock your deposit.
 
 ![social recovery remove recovery](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/removeRecovery.png)
-
-When an account is recoverable, we show a green shield icon next to that account on the Accounts page:
-
-![social recovery greenshield](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/accountPage.png)
-
 
 ## Rescue another account
 
