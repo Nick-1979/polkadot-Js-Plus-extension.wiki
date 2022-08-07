@@ -241,8 +241,8 @@ Here you can find some useful information about the social recovery, like "The m
 In configuration tab, you can configure your account to be recoverable by:
 
 * adding some friends' accounts, which will help to recover the account when needed
-* determining a threshold for friend's vouch , which is the number of vouches that is to be reached to recover the account
-* fill in a delay period, the delay after a recovery attempt is initialized that needs to pass before the account can be recovered
+* set a threshold for friend's vouch, which is the number of vouches that is to be reached to recover the account
+* set a delay period, the days after a recovery attempt is initialized that needs to pass before the account can be recovered
 
 ![social recovery configure](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/socialRecovery/configurationTab.png)
 
