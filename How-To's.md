@@ -274,7 +274,7 @@ If you lost your account, you need to create a new account, which we call rescue
 
 ### As a Rescuer
 
-A rescuer is who wants to recover a lost account. He needs to follows 3 steps as described below to rescue the lost account. 
+A rescuer is who wants to recover a lost account. He needs to follows 3 steps as described below to rescue a lost account.
 
 #### Step 1: Initiate Recovery Process
 
