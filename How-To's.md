@@ -8,27 +8,25 @@
 # Accounts page
 It shows the list of all accounts and their balances (total, available, reserved and USD equivalents), which you have created/imported on Polkadot/Kusama blockchain and parachains. Moreover the transfer, refresh, QRcode and staking icon buttons allow to a user to easily access these new features. The orange staking button indicates that the account has some coins staked.
 
-![accounts page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/accountsPage00.PNG)
-
 ![accounts page screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/accounts.png)
 
 # Transfer funds
 Add a recipient, can be chosen from local accounts to transfer between your accounts or enter a recipient on the same chain manually:
 
-![add recipient page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/addRecepiet00.PNG)
+![add recipient page screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/transfer/addRecepiet00.PNG)
 
 While Choosing an amount to transfer, the extension shows appropriate alerts based on your input. Max and All buttons are available to withdraw Max/All amounts from your account.
 
-![transfer funds page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transferFunds00.PNG)
+![transfer funds page screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/transfer/transferFunds00.PNG)
 
 In transaction confirmation page, confirm the transaction to broadcast it on the blockchain by entering your sending account's password.
 
-![confirm transaction page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer00.PNG)
+![confirm transaction page screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/transfer/confirmTransfer00.PNG)
 
 After a little while, depending on the network response time, transaction will be done, you see the following page and your balance(s) are updated.
 
-<!-- ![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer01.PNG) -->
-![transaction done page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmTransfer02.PNG)
+<!-- ![transaction done page screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/transfer/confirmTransfer01.PNG) -->
+![transaction done page screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/transfer/confirmTransfer02.PNG)
 
 # Transactions' history
 It can be accessed from the account page, which shows transactions history including transaction type, status, failure reason, time and date and a link to each transaction detail, as well as a Subscan link for more info.
