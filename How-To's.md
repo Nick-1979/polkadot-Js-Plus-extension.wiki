@@ -141,59 +141,59 @@ Notice, if you are the root of a pool, you need to change the state of the pool 
 # Crowdloans
 Contribution in crowd loans now is possible via the extension, go to 'crowdloan' menu:
 
-![contribute to crowdloans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/contributeInCrowdloans00.PNG)
+![contribute to crowdloans page screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/crowdloan/contributeInCrowdloans00.PNG)
  
 ## Auction
 Auction information and the bids if there is one will be shown.
 
-![view active auction and bids](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/auction.PNG)
+![view active auction and bids](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/crowdloan/auction.PNG)
 ### Contribute to crowdloans
 Choose an active crowdloan and hit next button.
 
-![view available crowd loans page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/crowdloans00.PNG)
+![view available crowd loans page screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/crowdloan/crowdloans00.PNG)
  
 Enter the contribution amount, consider the minimum, and confirm it.
 
-![confirm contribution page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/confirmContribute00.PNG)
+![confirm contribution page screenshot](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/crowdloan/confirmContribute00.PNG)
 
 # Governance
 Kusama/Polkadot governance is accessible via account menu.
 
-![governance menu](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance0.PNG)
+![governance menu](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/governance0.PNG)
 
-![governance index](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/governance1.PNG)
+![governance index](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/governance1.PNG)
 
 ## Referendums
 All active referendums listed with useful information are available via Democracy menu, where every token holder can vote.
 
-![referendums list](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/referendums.PNG)
+![referendums list](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/referendums.PNG)
 
 ### Vote a referendum
 Enter a vote value and determine the lock period for that amount, then enter the password to confirm your vote.
 
-![vote referendums](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/voteReferendum.PNG)
+![vote referendums](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/voteReferendum.PNG)
 
 ## Councils
 
 viewing council members/runners-up/candidates information, and voting them.
 
-![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/councillers.PNG)
+![council members](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/councillers.PNG)
 
 Enter a vote value, and select the members, note the order is important, also consider the voting bond.
 
-![council members](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/voteCouncil.PNG)
+![council members](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/voteCouncil.PNG)
 
 ### Motions
 
 viewing council motions information and links for more information.
 
-![view motions](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/motions.PNG)
+![view motions](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/motions.PNG)
 
 ### Treasury proposals
 
 viewing proposed proposals information and able to submit a new treasury proposal.
 
-![ view treasury proposal](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/treasuryProposals.PNG)
+![ view treasury proposal](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/treasuryProposals.PNG)
 
 Determine a beneficiary account and enter the requested amount, consider the collateral to submit a treasury proposal.
 
@@ -203,7 +203,7 @@ Determine a beneficiary account and enter the requested amount, consider the col
 
 viewing treasury tips information and able to propose a new tip.
 
-![view tips](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/tips.PNG)
+![view tips](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/governance/tips.PNG)
 
 Proposing a new tip, by determining the beneficiary address and set a reason, while considering report deposit.
 
