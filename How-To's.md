@@ -31,9 +31,9 @@ After a little while, depending on the network response time, transaction will b
 # Transactions' history
 It can be accessed from the account page, which shows transactions history including transaction type, status, failure reason, time and date and a link to each transaction detail, as well as a Subscan link for more info.
 
-![transaction history page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionHistory00.PNG)
+![transaction history page screenshot](https://github.com/Nick-1979/PolkadotJsPlusPictures/blob/main/history/transactionHistory00.PNG)
 
-![transaction detail page screenshot](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/screenshots/transactionHistory01.PNG)
+![transaction detail page screenshot](https://github.com/Nick-1979/PolkadotJsPlusPictures/blob/main/history/transactionHistory01.PNG)
 
 
 # QR code
