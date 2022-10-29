@@ -1,7 +1,7 @@
 # Welcome to the Polkadot js PLUS extension wiki!
 
 
-# ![polkadot{.js} plus extension](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/logo.jpg)
+# ![polkadot{.js} plus extension](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/Title.png)
 
 ***
 [How to's](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's)
@@ -32,6 +32,6 @@ The following features are currently available in the Polkadot js Plus extension
 * [Governance ](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#governance)(vote referendums, second proposals, vote/unvote councils, propose treasury proposals and tips, etc.)
 * [Social Recovery](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#social-recovery)
 
-# ![polkadot{.js} plus extension intro](https://github.com/Nick-1979/polkadot-Js-Plus-extension/blob/master/packages/extension-plus/docs/intro.png)
+# ![polkadot{.js} plus extension intro](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/intro.png)
 
 
