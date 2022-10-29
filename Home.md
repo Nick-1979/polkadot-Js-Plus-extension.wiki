@@ -31,6 +31,7 @@ The following features are currently available in the Polkadot js Plus extension
 * [Crowdloans ](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#crowdloans)(View Auctions and contribute to Crowdloans)
 * [Governance ](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#governance)(vote referendums, second proposals, vote/unvote councils, propose treasury proposals and tips, etc.)
 * [Social Recovery](https://github.com/Nick-1979/polkadot-Js-Plus-extension/wiki/How-To's#social-recovery)
+* [Proxy accounts](https://medium.com/@polkagate/proxy-accounts-in-polkadot-js-plus-af8dd0a128d7)
 
 # ![polkadot{.js} plus extension intro](https://raw.githubusercontent.com/Nick-1979/PolkadotJsPlusPictures/main/intro.png)
 
